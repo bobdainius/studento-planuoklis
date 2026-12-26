@@ -1,4 +1,4 @@
-"""Sesijos planuoklis | LIK IPTF
+"""Sesijos planuoklis
 
 Veikia vietoje. Pirmą kartą programa nuskaito kolegijos „EduPage“ lenteles,
 išsaugo kopiją jūsų kompiuteryje ir atveria sąsają naršyklėje. Jei duomenys
